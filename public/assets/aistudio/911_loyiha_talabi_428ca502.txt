@@ -1,0 +1,25 @@
+911 LOYIHASI — LOYIHA TALABLARI
+
+911 loyihasini yaratishimiz kerak. Maxsus ilova bo‘ladi. Ilovaga tergovchi va fuqaro kiradi. Tergovchilar uchun alohida login va parol, fuqarolar uchun esa alohida kirish tizimi bo‘ladi. Foydalanuvchi faqat birinchi marta tizimga kirayotganda login va parolini kiritadi. Shundan keyin har safar ilovaga kirganida avtomatik ravishda o‘z profiliga kirishi kerak.
+
+Bundan tashqari, men Telegram bot ochaman. Ilovani bot bilan bog‘laymiz. Botga kirgan odam /start tugmasini bosadi va bot ishga tushadi. Avval foydalanuvchidan gaplashadigan tilini, keyin viloyatini, shahar yoki tumanini hamda MFY nomini tanlash so‘raladi. Barcha viloyatlar, shaharlar, tumanlar va MFY nomlari O‘zbekiston Respublikasi hududidan olinadi. Ya’ni, barcha joy nomlari ilovaga yuklanadi.
+
+Foydalanuvchidan turgan joyining lokatsiyasini va telefon kontaktini olish uchun ruxsat so‘raladi. Shuningdek, odamlar botdan nima maqsadda foydalanayotgani aniqlanadi. Foydalanuvchi o‘z ma’lumotlarini kiritib bo‘lgach, bot orqali dumaloq video yuborishi kerak bo‘ladi. Bot Telegram orqali yuborilgan videoni qabul qilib, tegishli ilovaga uzatadi.
+
+Ilovaga AI tahlilchi qo‘shiladi. Video kelishi bilan AI uni tezda tahlil qiladi. Tahlilda quyidagilar aniqlanadi:
+- Video nima haqida ekani.
+- Arizachi kimligi.
+- Ariza yuborishdan maqsad nima ekani.
+- Videoda nimalar ko‘rsatilgani.
+- Videoda qonunbuzarlik tasvirlangan bo‘lsa, u ehtimol qaysi huquqbuzarlik yoki jinoyat turiga tegishli ekani.
+- Tegishli qonunchilikda qanday javobgarlik yoki jazo nazarda tutilgani.
+
+Buning uchun AI O‘zbekiston Respublikasi qonunchiligi, Konstitutsiyasi va zarur rasmiy hamda ishonchli manbalardan foydalanishi kerak. Men AI uchun qonunchilikka oid adabiyotlar va boshqa kerakli materiallarni taqdim etaman. AI tahlil natijalarini platformadagi maxsus administratorga yuboradi. Tahlil yakuniy huquqiy xulosa emas, balki mas’ul xodim ko‘rib chiqishi uchun dastlabki ma’lumot bo‘lishi kerak.
+
+Ilova xavfsizligi kuchaytirilishi kerak, chunki unda fuqarolarning shaxsiy ma’lumotlari saqlanadi. Odamlarning shaxsiy ma’lumotlari, videolari va lokatsiyasi himoyalanishi zarur.
+
+Administrator murojaatni ko‘rib chiqqach, foydalanuvchiga yuboradigan javobini platforma orqali yozadi. Ushbu javob Telegram bot orqali murojaatchining Telegram akkauntiga yetkaziladi.
+
+Bundan tashqari, ilovaga O‘zbekiston Respublikasi xaritasi joylashtiriladi. Murojaat qayerdan yuborilgan bo‘lsa, administratorga AI tahlillari bilan birgalikda murojaatchining ruxsat asosida olingan lokatsiyasi ham ko‘rsatiladi.
+
+Men loyihani yaratish uchun kerakli barcha ma’lumotlarni taqdim etaman. Masalan, Telegram bot tokeni, qonunchilikka oid adabiyotlar va boshqa zarur materiallar.
